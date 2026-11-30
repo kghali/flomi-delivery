@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FLOMI 0.6.10</title><style>
+<script>(function(){try{if(/[?&]en(=|&|$)/.test(location.search))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('ar')===0)location.replace('ar.html'+location.hash);}catch(e){}})();</script><title>FLOMI 0.6.10</title><style>
 :root{--green:#1b6b47;--soft:#e7f1ec;--ink:#1d2622;--muted:#5b6b63;--line:#d9e3de}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Sans",Arial,sans-serif;color:var(--ink);background:#f6f8f7;line-height:1.65;font-size:17px}
@@ -27,17 +27,26 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 @media (max-width:600px){nav ol{columns:1}figure{width:46%}body{font-size:16px}}
 @media print{body{background:#fff}section,nav{break-inside:avoid;border:none}header{background:#fff;color:var(--green)}}
 
-.sitebar{background:#fff;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;
-gap:2px 14px;padding:8px 16px;font-size:16px}
+.sitebar{position:sticky;top:0;z-index:20;background:#fff;border:none;border-radius:0;margin:0;
+border-bottom:1px solid var(--line);
+box-shadow:0 1px 6px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;
+padding:6px 16px;font-size:16px}
 .sitebar a{color:var(--green);text-decoration:none;padding:8px 2px}
 .sitebar a.here{font-weight:700;border-bottom:2px solid var(--green)}
 .sitebar .brand{font-weight:800;color:var(--ink);margin-inline-end:auto}
+section,[id]{scroll-margin-top:64px}
 .backhome{display:inline-block;margin:6px 0 0;color:var(--green);font-size:16px}
 
-.benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 6px}
-.benefit{background:var(--soft);border-radius:12px;padding:12px 14px}
-.benefit b{display:block;color:var(--green);font-size:17px;margin-bottom:4px}
-.benefit span{font-size:15px}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 4px}
+.benefit{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+border-top:4px solid var(--c);border-radius:14px;padding:14px}
+.benefit .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--bg);color:var(--c);
+display:flex;align-items:center;justify-content:center}
+.benefit svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;
+stroke-linejoin:round}
+.benefit b{display:block;color:var(--c);font-size:17px;margin-bottom:2px;line-height:1.35}
+.benefit span{font-size:15px;color:var(--ink)}
+.why{background:transparent;border:none;padding:4px 0}
 @media (max-width:600px){.benefits{grid-template-columns:1fr}}
 .download{display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-size:20px;
 font-weight:600;padding:16px 20px;border-radius:14px;margin:16px 0 8px}
@@ -47,13 +56,10 @@ font-weight:600;padding:16px 20px;border-radius:14px;margin:16px 0 8px}
 .links li{margin:0;border-top:1px solid var(--line)}
 .links li:first-child{border-top:none}
 .links a{display:block;padding:12px 2px;color:var(--green);text-decoration:none;font-size:18px}
-.switch{color:#fff;opacity:.9;font-size:15px}
-section a{color:var(--green)}
-.download{color:#fff}
 </style></head>
 <body>
-<div class="sitebar"><a class="brand" href="#">FLOMI</a><a href="#en" lang="en">English</a><a href="#ar" lang="ar">العربية</a></div>
-<header><h1>FLOMI</h1><p>Flock Operations &amp; Management Intelligence</p></header>
-<main><section id="en" lang="en" dir="ltr"><h2>FLOMI for Android</h2><p>Your farm&#x27;s records on your phone: animals, breeding and lambing, health, weights, feeding, sales, purchases, costs and tasks. It works without the internet.</p><a class="download" href="FLOMI-0.6.10.apk" download>Download the app</a><p class="details">Version 0.6.10 · 92 MB · Android phones</p><div class="note">Without a licence code, FLOMI is a 30-day trial with up to 15 animals on one farm. To get a licence, contact the person who gave you this page.</div><h2>Why FLOMI</h2><div class="benefits"><div class="benefit"><b>Works on your phone alone</b><span>The whole app and your farm&#x27;s records live on the phone. No server, no computer.</span></div><div class="benefit"><b>No internet needed</b><span>Record in the field, the barn or the market, with or without a signal.</span></div><div class="benefit"><b>No account, no password to remember</b><span>Open the app and start. The phone&#x27;s own lock (pattern, PIN or fingerprint) protects it.</span></div><div class="benefit"><b>Simple to use</b><span>Clear screens in Arabic or English, chosen at the first start, and a checklist to set up the farm.</span></div><div class="benefit"><b>Your data is safe and stays yours</b><span>It never leaves the phone unless you send it. One file backs up the whole farm and brings it back on a new phone.</span></div><div class="benefit"><b>Easy licence and renewal</b><span>Try it free for 30 days. A licence is a short code sent by message: no card and no online account. Renewing is one request from the app. Your records are never locked: you can always read them and back them up.</span></div></div><h2>Guides</h2><ul class="links"><li><a href="FLOMI-Install-guide-EN.html">Installing the app</a></li><li><a href="FLOMI-User-guide-EN.html">User guide</a></li></ul><p><a href="#ar">العربية</a></p></section><section id="ar" lang="ar" dir="rtl"><h2>FLOMI لأندرويد</h2><p>سجلات مزرعتك على هاتفك: الحيوانات، والتناسل والولادة، والصحة، والأوزان، والتغذية، والمبيعات، والمشتريات، والتكاليف، والمهام. يعمل دون إنترنت.</p><a class="download" href="FLOMI-0.6.10.apk" download>تنزيل التطبيق</a><p class="details">الإصدار 0.6.10 · 92 ميغابايت · هواتف أندرويد</p><div class="note">بدون رمز ترخيص، FLOMI نسخة تجريبية لمدة 30 يومًا بما يصل إلى 15 حيوانًا في مزرعة واحدة. للحصول على ترخيص، تواصل مع من أعطاك هذه الصفحة.</div><h2>لماذا FLOMI</h2><div class="benefits"><div class="benefit"><b>يعمل على هاتفك وحده</b><span>التطبيق كله وسجلات مزرعتك على الهاتف. لا خادم ولا حاسوب.</span></div><div class="benefit"><b>لا حاجة إلى الإنترنت</b><span>سجّل في الحقل أو الحظيرة أو السوق، بإشارة أو دونها.</span></div><div class="benefit"><b>لا حساب ولا كلمة مرور تتذكرها</b><span>افتح التطبيق وابدأ. يحميه قفل الهاتف نفسه (النمط أو الرمز أو البصمة).</span></div><div class="benefit"><b>سهل الاستخدام</b><span>شاشات واضحة بالعربية أو الإنجليزية تختارها عند أول تشغيل، وقائمة خطوات لإعداد المزرعة.</span></div><div class="benefit"><b>بياناتك آمنة وتبقى لك</b><span>لا تغادر الهاتف إلا إذا أرسلتها أنت. ملف واحد يحفظ المزرعة كلها ويعيدها على هاتف جديد.</span></div><div class="benefit"><b>ترخيص وتجديد سهلان</b><span>جرّبه مجانًا 30 يومًا. الترخيص رمز قصير يصلك برسالة: لا بطاقة ولا حساب على الإنترنت. والتجديد طلب واحد من التطبيق. ولا تُقفل سجلاتك أبدًا: تستطيع دائمًا قراءتها ونسخها احتياطيًا.</span></div></div><h2>المساعدة</h2><ul class="links"><li><a href="FLOMI-Install-guide-AR.html">تثبيت التطبيق</a></li><li><a href="FLOMI-User-guide-AR.html">دليل الاستخدام</a></li></ul><p><a href="#en">English</a></p></section></main>
+<nav class="sitebar" lang="en" dir="ltr"><a class="brand" href="index.html?en" dir="ltr">FLOMI</a><a href="index.html?en" class="here" aria-current="page">Home</a><a href="FLOMI-Install-guide-EN.html">Installing</a><a href="FLOMI-User-guide-EN.html">User guide</a><a href="ar.html" lang="ar">العربية</a></nav>
+<header><h1>FLOMI for Android</h1><p>Your farm&#x27;s records on your phone: animals, breeding and lambing, health, weights, feeding, sales, purchases, costs and tasks. It works without the internet.</p></header>
+<main><section><a class="download" href="FLOMI-0.6.10.apk" download>Download the app</a><p class="details">Version 0.6.10 · 92 MB · Android phones</p><div class="note">Without a licence code, FLOMI is a 30-day trial with up to 15 animals on one farm. To get a licence, contact the person who gave you this page.</div></section><section class="why"><h2>Why FLOMI</h2><div class="benefits"><div class="benefit" style="--c:#1b6b47;--bg:#e3f1e9"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><div><b>Works on your phone alone</b><span>The whole app and your farm&#x27;s records live on the phone. No server, no computer.</span></div></div><div class="benefit" style="--c:#1d5fbf;--bg:#e4edfb"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10 10 0 0 1 14 0"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><path d="M12 19h.01"/><path d="M3 3l18 18"/></svg></div><div><b>No internet needed</b><span>Record in the field, the barn or the market, with or without a signal.</span></div></div><div class="benefit" style="--c:#b85a0e;--bg:#fcefe2"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg></div><div><b>No account, no password to remember</b><span>Open the app and start. The phone&#x27;s own lock (pattern, PIN or fingerprint) protects it.</span></div></div><div class="benefit" style="--c:#6e45b0;--bg:#efe8fa"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg></div><div><b>Simple to use</b><span>Clear screens in Arabic or English, chosen at the first start, and a checklist to set up the farm.</span></div></div><div class="benefit" style="--c:#0d7470;--bg:#e0f3f2"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><div><b>Your data is safe and stays yours</b><span>It never leaves the phone unless you send it. One file backs up the whole farm and brings it back on a new phone.</span></div></div><div class="benefit" style="--c:#b3304a;--bg:#fbe7eb"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L21 2"/><path d="M16 7l3 3"/><path d="M19 4l2 2"/></svg></div><div><b>Easy licence and renewal</b><span>Try it free for 30 days. A licence is a short code sent by message: no card and no online account. Renewing is one request from the app. Your records are never locked: you can always read them and back them up.</span></div></div></div></section><section><h2>Guides</h2><ul class="links"><li><a href="FLOMI-Install-guide-EN.html">Installing the app</a></li><li><a href="FLOMI-User-guide-EN.html">User guide</a></li></ul></section></main>
 <footer>FLOMI 0.6.10</footer>
 </body></html>
