@@ -8,24 +8,27 @@ body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Sans",Arial
 header{background:var(--green);color:#fff;padding:32px 20px 28px}
 header h1{margin:0 0 6px;font-size:30px}
 header p{margin:0;opacity:.9}
-main{max-width:860px;margin:0 auto;padding:20px}
+main{max-width:900px;margin:0 auto;padding:20px}
 nav{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:22px}
 nav h2{margin:0 0 8px;font-size:18px}
 nav ol{margin:0;padding:0;list-style:none;columns:2;column-gap:28px}
+nav li{margin:3px 0;break-inside:avoid}
 nav a{color:var(--green);text-decoration:none}
 section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:18px}
 section h2{margin:0 0 10px;color:var(--green);font-size:22px}
+section h3{margin:22px 0 6px;font-size:18px;color:var(--ink);border-bottom:2px solid var(--soft);padding-bottom:3px}
 ul,ol{padding-inline-start:24px}
 li{margin:4px 0}
 .note{background:var(--soft);border-inline-start:4px solid var(--green);padding:10px 14px;border-radius:8px;margin:12px 0}
-.figs{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}
-figure{margin:0;width:220px}
+.warn{background:#fdf3e1;border-inline-start:4px solid #b36b00;padding:10px 14px;border-radius:8px;margin:12px 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:14px 0}
+figure{margin:0;width:230px}
 figure img{width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.08)}
 figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:6px}
 .version{color:var(--muted);font-size:14px;margin:0 0 18px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 @media (max-width:600px){nav ol{columns:1}figure{width:46%}body{font-size:16px}}
-@media print{body{background:#fff}section,nav{break-inside:avoid;border:none}header{background:#fff;color:var(--green)}}
+@media print{body{background:#fff}section,nav{border:none}figure{break-inside:avoid}header{background:#fff;color:var(--green)}}
 
 .sitebar{position:sticky;top:0;z-index:20;background:#fff;border:none;border-radius:0;margin:0;
 border-bottom:1px solid var(--line);
